@@ -6,7 +6,7 @@ const galleryData = [
     {
         title: "Smart Classroom",
         category: "classrooms",
-        image: "asset/images/Groupphoto.jpg"
+        image: "asset/images/Groupphoto.jpeg"
     },
 
     {
