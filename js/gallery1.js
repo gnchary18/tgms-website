@@ -63,16 +63,15 @@ const galleryData = [
         image: "asset/images/gallery/infrastructure/building1.jpg"
     },
 
-    {
-        title: "Vocational Course Activities",
-        category: "vocational",
-        image: "asset/images/vocational/vocational1.jpeg"
-    },
-    {
-        title: "Vocational Course Activities",
-        category: "vocational",
-        image: "asset/images/vocational/vocational2.jpeg"
-    },
+    {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational1.jpeg" },
+    {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational2.jpeg" },
+    {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational3.jpeg" },
+    {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational4.jpeg" },
+    {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational5.jpeg" },
+    {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational6.jpeg" },
+    {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational7.jpeg" },
+    {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational8.jpeg" },
+    {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational9.jpeg" },
 
     {
         title: "School Celebrations",
