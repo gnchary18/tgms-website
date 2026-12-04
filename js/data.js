@@ -18,7 +18,7 @@ window.SITE = {
   nav: [
     ["/", "Home"],
     ["/about/", "About Us"],
-    ["../academics.html", "Academics"],
+    ["/academics/", "Academics"],
     ["../admissions.html", "Admissions"],
     ["../facilities.html", "Facilities"],
    ["../Staff.html", "Staff"],
