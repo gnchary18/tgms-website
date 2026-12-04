@@ -16,8 +16,8 @@ window.SITE = {
 
   // ---- Navigation (file name, label) ----
   nav: [
-    ["../index.html", "Home"],
-    ["/about/", "About Us"],
+    ["/", "Home"],
+    ["./about.html", "About Us"],
     ["../academics.html", "Academics"],
     ["../admissions.html", "Admissions"],
     ["../facilities.html", "Facilities"],
