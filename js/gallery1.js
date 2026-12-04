@@ -3,66 +3,16 @@
 
 const galleryData = [
 
-    {
-        title: "Smart Classroom",
-        category: "classrooms",
-        image: "asset/images/Groupphoto.jpeg"
-    },
-
-    {
-        title: "Classroom Activities",
-        category: "classrooms",
-        image: "asset/images/gallery/classrooms/classroom2.jpg"
-    },
-
-    {
-        title: "Computer Laboratory",
-        category: "labs",
-        image: "asset/images/gallery/labs/lab1.jpg"
-    },
-
-    {
-        title: "Practical Sessions",
-        category: "labs",
-        image: "asset/images/ptm1.jpg"
-    },
-
-    {
-        title: "Student Activities",
-        category: "activities",
-        image: "asset/images/gallery/activities/activity1.jpg"
-    },
-
-    {
-        title: "Group Activities",
-        category: "activities",
-        image: "asset/images/gallery/activities/activity2.jpg"
-    },
-
-    {
-        title: "Sports Activities",
-        category: "sports",
-        image: "asset/images/gallery/sports/sports1.jpg"
-    },
-
-    {
-        title: "Annual Sports Meet",
-        category: "sports",
-        image: "asset/images/gallery/sports/sports2.jpg"
-    },
-
-    {
-        title: "Cultural Programme",
-        category: "cultural",
-        image: "asset/images/gallery/cultural/cultural1.jpg"
-    },
-
-    {
-        title: "Campus Infrastructure",
-        category: "infrastructure",
-        image: "asset/images/gallery/infrastructure/building1.jpg"
-    },
-
+    {title: "Smart Classroom", category: "classrooms",image: "asset/images/Groupphoto.jpeg"},
+    {title: "Classroom Activities", category: "classrooms", image: "asset/images/gallery/classrooms/classroom2.jpg"},
+    {title: "Computer Laboratory", category: "labs", image: "asset/images/gallery/labs/lab1.jpg"},
+    {title: "Practical Sessions", category: "labs",image: "asset/images/ptm1.jpg"},
+    {title: "Student Activities",category: "activities",image: "asset/images/gallery/activities/activity1.jpg"},
+    {title: "Group Activities",category: "activities",image: "asset/images/gallery/activities/activity2.jpg"},
+    {title: "Sports Activities",category: "sports",image: "asset/images/gallery/sports/sports1.jpg"},
+    {title: "Annual Sports Meet",category: "sports",image: "asset/images/gallery/sports/sports2.jpg"},
+    {title: "Cultural Programme",category: "cultural",image: "asset/images/gallery/cultural/cultural1.jpg"},
+    {title: "Campus Infrastructure",category: "infrastructure",image: "asset/images/gallery/infrastructure/building1.jpg"},
     {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational1.jpeg" },
     {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational2.jpeg" },
     {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational3.jpeg" },
@@ -72,13 +22,7 @@ const galleryData = [
     {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational7.jpeg" },
     {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational8.jpeg" },
     {title: "Vocational Course Activities",category: "vocational",image: "asset/images/vocational/vocational9.jpeg" },
-
-    {
-        title: "School Celebrations",
-        category: "events",
-        image: "asset/images/gallery/events/event1.jpg"
-    }
-
+    {title: "School Celebrations",category: "events",image: "asset/images/gallery/events/event1.jpg"}
 ];
 
 const galleryGrid = document.getElementById("galleryGrid");
