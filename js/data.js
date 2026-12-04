@@ -19,13 +19,13 @@ window.SITE = {
     ["/", "Home"],
     ["/about/", "About Us"],
     ["/academics/", "Academics"],
-    ["../admissions.html", "Admissions"],
-    ["../facilities.html", "Facilities"],
-   ["../Staff.html", "Staff"],
-    ["../links.html","Official links"],
-    ["../gallery1.html", "Gallery"],
-    ["../notices.html", "Notices"],
-    ["../contact.html", "Contact"]
+    ["/admissions/", "Admissions"],
+    ["/facilities/", "Facilities"],
+   ["/Staff/", "Staff"],
+    ["/links/","Official links"],
+    ["/gallery1/", "Gallery"],
+    ["/notices/", "Notices"],
+    ["/contact/", "Contact"]
   ],
 
   // ---- Notices: newest first. type: "general" | "admission" | "exam" | "event" ----
