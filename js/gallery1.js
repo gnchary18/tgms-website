@@ -24,7 +24,7 @@ const galleryData = [
     {
         title: "Practical Sessions",
         category: "labs",
-        image: "asset/images/lab2.jpg"
+        image: "asset/images/ptm1.jpg"
     },
 
     {
