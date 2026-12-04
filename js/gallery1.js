@@ -64,9 +64,14 @@ const galleryData = [
     },
 
     {
-        title: "Teaching Faculty",
-        category: "staff",
-        image: "asset/images/gallery/staff/staff1.jpg"
+        title: "Vocational Course Activities",
+        category: "vocational",
+        image: "asset/images/vocational/vocational1.jpeg"
+    },
+    {
+        title: "Vocational Course Activities",
+        category: "vocational",
+        image: "asset/images/vocational/vocational2.jpeg"
     },
 
     {
