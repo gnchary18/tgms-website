@@ -18,8 +18,7 @@ const employeeData = {
     { id: "9002975", name: "Ancha Renuka", designation: "TGT in Mathematics ", photo: "../asset/images/staff/ANCHA_RENUKA.jpg", initials: "R" },
     { id: "9000251", name: "Abdul Ravoof Mohammad", designation: "TGT in Hindi", photo: "../asset/images/staff/ABDUL_RAVOOF_MOHAMMED.jpg", initials: "R" },
     { id: "9000873", name: "Battu Suhasini", designation: "TGT in Science ", photo: "../asset/images/staff/BATTU_SUHASINI.jpg", initials: "S" },
-     ,
-      ],
+     ],
   outsourcing: [
     { id: "9003584", name: "Bhukya Manjula", designation: "Physical Director", photo: "../asset/images/staff/BHUKYA_MANJULA.jpg", initials: "E1" },
     { id: "        ", name: "Penjarla Sandeep", designation: "Vocational Trainer", photo: "../asset/images/staff/PENJARLA_SANDEEP.jpg", initials: "E2" },
