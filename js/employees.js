@@ -13,15 +13,13 @@ const employeeData = {
     { id: "9000443", name: "Sabbani Sumalatha", designation: "PGT in Chemistry ", photo: "../asset/images/staff/SABBANI_SUMALATHA.jpg", initials: "S" },
     { id: "9002671", name: "Babu John.MD", designation: "PGT in Zoology", photo: "../asset/images/staff/BABU_JOHN_MD.jpg", initials: "B" },
     { id: "9000432", name: "Vadluri Srinivas", designation: "PGT in Civics ", photo: "../asset/images/staff/VADLURI_SRINIVAS.jpg", initials: "S" },
-    
     { id: "9001069", name: "Alnaz Anjum", designation: "PGT in Botony ", photo: "../asset/images/staff/ALNAZ_ANJUM.jpg", initials: "A" },
     { id: "9002179", name: "Peddi Chandra Shekhar", designation: "TGT in Telugu ", photo: "../asset/images/staff/PEDDI_CHANDRASHEKAR.jpg", initials: "C" },
     { id: "9002975", name: "Ancha Renuka", designation: "TGT in Mathematics ", photo: "../asset/images/staff/ANCHA_RENUKA.jpg", initials: "R" },
     { id: "9000251", name: "Abdul Ravoof Mohammad", designation: "TGT in Hindi", photo: "../asset/images/staff/ABDUL_RAVOOF_MOHAMMED.jpg", initials: "R" },
     { id: "9000873", name: "Battu Suhasini", designation: "TGT in Science ", photo: "../asset/images/staff/BATTU_SUHASINI.jpg", initials: "S" },
      ,
-    
-  ],
+      ],
   outsourcing: [
     { id: "9003584", name: "Bhukya Manjula", designation: "Physical Director", photo: "../asset/images/staff/BHUKYA_MANJULA.jpg", initials: "E1" },
     { id: "        ", name: "Penjarla Sandeep", designation: "Vocational Trainer", photo: "../asset/images/staff/PENJARLA_SANDEEP.jpg", initials: "E2" },
@@ -29,7 +27,7 @@ const employeeData = {
     { id: "22604", name: "Bandari Gouthami", designation: "Data Entry Operator", photo: "../asset/images/staff/BANDARI_GOUTHAMI.jpg", initials: "E2" },
     { id: "       ", name: "Banoth Shailaja", designation: "ICT Instructor", photo: "../asset/images/staff/BANOTH_SHAILAJA.jpg", initials: "E1" },
     { id: "22160", name: "Narahari Guguloth", designation: "Office Subordinate", photo: "../asset/images/staff/NARAHARI_GUGULOTH.jpg", initials: "E2" },
-     { id: "9003586", name: "Kamatam Laxman", designation: "Night Watchmen", photo: "../asset/images/staff/KAMATAM_LAXMAN.jpg", initials: "E1" },
+    { id: "9003586", name: "Kamatam Laxman", designation: "Night Watchmen", photo: "../asset/images/staff/KAMATAM_LAXMAN.jpg", initials: "E1" },
   ],
   hourly: [
     { id: "21907", name: "Middela Laxmi", designation: "PGT in Telugu", photo: "../asset/images/staff/MIDDELA_LAXMI.jpg", initials: "E1" },
