@@ -103,9 +103,9 @@ function renderEmployees() {
 
   const fileName = window.location.pathname.split("/").pop().toLowerCase();
   const categoryByPage = {
-    "regular.html": "regular",
-    "outsourcing.html": "outsourcing",
-    "hourly.html": "hourly"
+    "../regular/": "regular",
+    "../outsourcing/": "outsourcing",
+    "../hourly/": "hourly"
   };
   const category = categoryByPage[fileName];
   const employees = category ? employeeData[category] : [];
