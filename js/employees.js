@@ -95,29 +95,44 @@ function createEmployeeCard(employee) {
   return card;
 }
 
+
 function renderEmployees() {
   const list = document.getElementById("employee-list");
   if (!list) return;
 
-  const fileName = window.location.pathname.split("/").pop().toLowerCase();
-  const categoryByPage = {
-    "../regular/": "regular",
-    "../outsourcing/": "outsourcing",
-    "../hourly/": "hourly"
-  };
-  const category = categoryByPage[fileName];
-  const employees = category ? employeeData[category] : [];
+  const path = window.location.pathname.toLowerCase();
 
-  if (!employees || employees.length === 0) {
+  let category = "";
+
+  if (path.includes("/regular/")) {
+    category = "regular";
+  } 
+  else if (path.includes("/outsourcing/")) {
+    category = "outsourcing";
+  } 
+  else if (path.includes("/hourly/")) {
+    category = "hourly";
+  }
+
+  const employees = employeeData[category] || [];
+
+  list.innerHTML = "";
+
+  if (employees.length === 0) {
     const note = document.createElement("p");
     note.className = "empty-note";
-    note.textContent = "Employee details will appear here once they are added.";
+    note.textContent =
+      "Employee details will appear here once they are added.";
+
     list.appendChild(note);
     return;
   }
 
-  employees.forEach(employee => list.appendChild(createEmployeeCard(employee)));
+  employees.forEach(employee => {
+    list.appendChild(createEmployeeCard(employee));
+  });
 }
+
 
 function setupDropdown() {
   document.querySelectorAll(".dropdown").forEach(dropdown => {
