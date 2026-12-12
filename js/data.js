@@ -22,7 +22,7 @@ window.SITE = {
     ["/admissions/", "Admissions"],
     ["/facilities/", "Facilities"],
    ["/Staff/", "Staff"],
-    ["/links/","Official links"],
+    ["/link/","Official links"],
     ["/gallery1/", "Gallery"],
     ["/notices/", "Notices"],
     ["/contact/", "Contact"]
