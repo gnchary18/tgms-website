@@ -11,74 +11,75 @@
     }
 
     /* ---------- Header ---------- */
-    function buildHeader() {
-        var host = document.getElementById("site-header");
-        if (!host) return;
-        var links = S.nav.map(function(n) {
-            var on = page === n[0] || (page === "" && n[0] === "index.html");
-            return '<a href="' + n[0] + '"' + (on ? ' class="active" aria-current="page"' : "") + ">" + esc(n[1]) + "</a>";
-        }).join("");
-       
-host.innerHTML =
-    '<div class="topbar"><div class="container">' +
-    '<span>📞 ' + esc(S.phone) + ' &nbsp;|&nbsp; ✉️ ' + esc(S.email) + '</span>' +
-    '<span>🕘 ' + esc(S.officeHours) + '</span></div></div>' +
+    
+/* ---------- Header ---------- */
+function buildHeader() {
+    var host = document.getElementById("site-header");
+    if (!host) return;
 
-    '<header class="site-header">' +
-    '<div class="container">' +
+    var links = S.nav.map(function(n) {
+        var on = page === n[0] || (page === "" && n[0] === "index.html");
 
-        /* FIRST ROW: BRANDING */
-        '<div class="header-main">' +
+        return '<a href="' + n[0] + '"' +
+            (on ? ' class="active" aria-current="page"' : "") +
+            '>' + esc(n[1]) + '</a>';
+    }).join("");
 
-            '<a class="brand" href="index.html" aria-label="' + esc(S.name) + ' home">' +
-                '<img src="../asset/images/pmshrilogo.jpeg" alt="" width="80" height="80">' +
-                '<span class="brand-text">' +
-                    '<strong>' + esc(S.name) + '</strong>' +
-                    '<small>' + esc(S.tagline) + '</small>' +
-                '</span>' +
-            '</a>' 
-    +'</div>'
+    host.innerHTML =
+        '<div class="topbar"><div class="container">' +
+            '<span>📞 ' + esc(S.phone) +
+            ' &nbsp;|&nbsp; ✉️ ' + esc(S.email) + '</span>' +
+            '<span>🕘 ' + esc(S.officeHours) + '</span>' +
+        '</div></div>' +
 
-            '<div ><button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">☰</button>' +
+        '<header class="site-header">' +
+            '<div class="container">' +
 
-        '</div>' +
+                '<div class="header-main">' +
 
-        /* SECOND ROW: NAVIGATION */
-        '<nav class="nav" id="nav" aria-label="Main">' +
-            links +
-        '</nav>' +
+                    '<a class="brand" href="index.html" aria-label="' +
+                        esc(S.name) + ' home">' +
 
-    '</div>' +
-    '</header>';
+                        '<img src="../asset/images/pmshrilogo.jpeg" ' +
+                        'alt="" width="80" height="80">' +
 
-        var btn = host.querySelector(".nav-toggle");
-        var nav = host.querySelector(".nav");
+                        '<span class="brand-text">' +
+                            '<strong>' + esc(S.name) + '</strong>' +
+                            '<small>' + esc(S.tagline) + '</small>' +
+                        '</span>' +
+
+                    '</a>' +
+
+                    '<button class="nav-toggle" ' +
+                    'aria-label="Toggle menu" ' +
+                    'aria-expanded="false" ' +
+                    'aria-controls="nav">☰</button>' +
+
+                '</div>' +
+
+                '<nav class="nav" id="nav" aria-label="Main">' +
+                    links +
+                '</nav>' +
+
+            '</div>' +
+        '</header>';
+
+    // Mobile navigation toggle
+    var btn = host.querySelector(".nav-toggle");
+    var nav = host.querySelector("#nav");
+
+    if (btn && nav) {
         btn.addEventListener("click", function() {
+
             var open = nav.classList.toggle("open");
-            btn.setAttribute("aria-expanded", open);
+
+            btn.setAttribute("aria-expanded", String(open));
+            btn.innerHTML = open ? "✕" : "☰";
+
         });
     }
-
-// MOBILE NAVIGATION TOGGLE
-
-const navToggle = host.querySelector(".nav-toggle");
-const navigation = host.querySelector("#nav");
-
-if (navToggle && navigation) {
-
-    navToggle.addEventListener("click", function () {
-
-        const isOpen = navigation.classList.toggle("open");
-
-        navToggle.setAttribute(
-            "aria-expanded",
-            String(isOpen)
-        );
-
-        navToggle.innerHTML = isOpen ? "✕" : "☰";
-    });
-
 }
+
 
     /* ---------- Footer ---------- */
     function buildFooter() {
