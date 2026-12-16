@@ -18,16 +18,37 @@
             var on = page === n[0] || (page === "" && n[0] === "index.html");
             return '<a href="' + n[0] + '"' + (on ? ' class="active" aria-current="page"' : "") + ">" + esc(n[1]) + "</a>";
         }).join("");
-        host.innerHTML =
-            '<div class="topbar"><div class="container">' +
-            "<span>📞 " + esc(S.phone) + " &nbsp;|&nbsp; ✉️ " + esc(S.email) + "</span>" +
-            "<span>🕘 " + esc(S.officeHours) + "</span></div></div>" +
-            '<header class="site-header"><div class="container">' +
-            '<div><span> <a class="brand" href="index.html" aria-label="' + esc(S.name) + ' home">' +
-            '<img src="../asset/images/pmshrilogo.jpeg" alt="" width="80" height="80">' +
-            "<strong>" + esc(S.name) + "</strong><small>" + esc(S.tagline) + "</small></span></a>" +
-            '<span><button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">☰</button></span></div>' +
-            '<span><nav class="nav" id="nav" aria-label="Main"></span>' + links + "</nav></div></header>";
+       
+host.innerHTML =
+    '<div class="topbar"><div class="container">' +
+    '<span>📞 ' + esc(S.phone) + ' &nbsp;|&nbsp; ✉️ ' + esc(S.email) + '</span>' +
+    '<span>🕘 ' + esc(S.officeHours) + '</span></div></div>' +
+
+    '<header class="site-header">' +
+    '<div class="container">' +
+
+        /* FIRST ROW: BRANDING */
+        '<div class="header-main">' +
+
+            '<a class="brand" href="index.html" aria-label="' + esc(S.name) + ' home">' +
+                '<img src="../asset/images/pmshrilogo.jpeg" alt="" width="80" height="80">' +
+                '<span class="brand-text">' +
+                    '<strong>' + esc(S.name) + '</strong>' +
+                    '<small>' + esc(S.tagline) + '</small>' +
+                '</span>' +
+            '</a>' +
+
+            '<button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">☰</button>' +
+
+        '</div>' +
+
+        /* SECOND ROW: NAVIGATION */
+        '<nav class="nav" id="nav" aria-label="Main">' +
+            links +
+        '</nav>' +
+
+    '</div>' +
+    '</header>';
 
         var btn = host.querySelector(".nav-toggle");
         var nav = host.querySelector(".nav");
