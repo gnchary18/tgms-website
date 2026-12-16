@@ -23,10 +23,10 @@
             "<span>📞 " + esc(S.phone) + " &nbsp;|&nbsp; ✉️ " + esc(S.email) + "</span>" +
             "<span>🕘 " + esc(S.officeHours) + "</span></div></div>" +
             '<header class="site-header"><div class="container">' +
-            '<span> <a class="brand" href="index.html" aria-label="' + esc(S.name) + ' home">' +
+            '<div><span> <a class="brand" href="index.html" aria-label="' + esc(S.name) + ' home">' +
             '<img src="../asset/images/pmshrilogo.jpeg" alt="" width="80" height="80">' +
             "<strong>" + esc(S.name) + "</strong><small>" + esc(S.tagline) + "</small></span></a>" +
-            '<span><button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">☰</button></span>' +
+            '<span><button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">☰</button></span></div>' +
             '<span><nav class="nav" id="nav" aria-label="Main"></span>' + links + "</nav></div></header>";
 
         var btn = host.querySelector(".nav-toggle");
