@@ -36,9 +36,10 @@ host.innerHTML =
                     '<strong>' + esc(S.name) + '</strong>' +
                     '<small>' + esc(S.tagline) + '</small>' +
                 '</span>' +
-            '</a>' +
+            '</a>' 
+    +'</div>'
 
-            '<button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">☰</button>' +
+            '<div ><button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">☰</button>' +
 
         '</div>' +
 
