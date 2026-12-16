@@ -1096,3 +1096,102 @@ select:focus {
         min-width: 100px;
     }
 }
+
+/* ==================================
+   HEADER TWO-ROW STRUCTURE
+================================== */
+
+.site-header > .container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* First row - Branding */
+
+.header-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 3%;
+    box-sizing: border-box;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* Second row - Navigation */
+
+.site-header .nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    padding: 12px 15px;
+    box-sizing: border-box;
+    background: #f3f7fd;
+}
+
+/* 3D navigation buttons */
+
+.site-header .nav > a,
+.site-header .nav li > a {
+    flex: 1 1 0;
+    min-width: 0;
+    white-space: nowrap;
+    text-align: center;
+    text-decoration: none;
+
+    padding: 15px 5px;
+    font-size: 13px;
+    font-weight: 700;
+
+    color: #123b70 !important;
+    background: linear-gradient(145deg, #ffffff, #dce9fb);
+
+    border: 1px solid #b9cde8;
+    border-radius: 9px;
+
+    box-shadow: 3px 4px 7px rgba(0,0,0,0.15);
+    transition: all 0.25s ease;
+}
+
+/* Hover effect */
+
+.site-header .nav a:hover {
+    color: #ffffff !important;
+    background: linear-gradient(145deg, #0878e8, #003d91);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 12px rgba(0,50,120,0.3);
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .site-header .nav {
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    .site-header .nav > a,
+    .site-header .nav li > a {
+        flex: 0 0 110px;
+    }
+}
+
