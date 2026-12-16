@@ -26,8 +26,8 @@
             '<span> <a class="brand" href="index.html" aria-label="' + esc(S.name) + ' home"></span>' +
             '<img src="../asset/images/pmshrilogo.jpeg" alt="" width="80" height="80">' +
             "<span><strong>" + esc(S.name) + "</strong><small>" + esc(S.tagline) + "</small></span></a>" +
-            '<button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">☰</button>' +
-            '<nav class="nav" id="nav" aria-label="Main">' + links + "</nav></div></header>";
+            '<span><button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">☰</button></span>' +
+            '<span><nav class="nav" id="nav" aria-label="Main"></span>' + links + "</nav></div></header>";
 
         var btn = host.querySelector(".nav-toggle");
         var nav = host.querySelector(".nav");
