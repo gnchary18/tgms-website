@@ -1053,7 +1053,7 @@ select:focus {
     text-align: center;
     text-decoration: none;
     padding: 13px 32px;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 700;
     color: #123b70 !important;
     background: linear-gradient( 145deg, #ffffff, #dce9fb);
