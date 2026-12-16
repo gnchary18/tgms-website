@@ -59,6 +59,27 @@ host.innerHTML =
         });
     }
 
+// MOBILE NAVIGATION TOGGLE
+
+const navToggle = host.querySelector(".nav-toggle");
+const navigation = host.querySelector("#nav");
+
+if (navToggle && navigation) {
+
+    navToggle.addEventListener("click", function () {
+
+        const isOpen = navigation.classList.toggle("open");
+
+        navToggle.setAttribute(
+            "aria-expanded",
+            String(isOpen)
+        );
+
+        navToggle.innerHTML = isOpen ? "✕" : "☰";
+    });
+
+}
+
     /* ---------- Footer ---------- */
     function buildFooter() {
         var host = document.getElementById("site-footer");
